@@ -1,0 +1,77 @@
+[
+  {
+    "id": "web-development",
+    "domain": "Web Development",
+    "emoji": "🌐",
+    "description": "HTML, CSS, JavaScript and modern frameworks to build for the web.",
+    "links": [
+      { "title": "MDN Web Docs", "url": "https://developer.mozilla.org/", "type": "docs", "description": "The go-to reference for HTML, CSS and JavaScript." },
+      { "title": "javascript.info", "url": "https://javascript.info/", "type": "course", "description": "A modern JavaScript tutorial from basics to advanced topics." },
+      { "title": "React — Learn", "url": "https://react.dev/learn", "type": "docs", "description": "Official, interactive guide to thinking in React." },
+      { "title": "A Complete Guide to Flexbox", "url": "https://css-tricks.com/snippets/css/a-guide-to-flexbox/", "type": "article", "description": "Visual cheat sheet for every Flexbox property." },
+      { "title": "web.dev Learn", "url": "https://web.dev/learn", "type": "course", "description": "Free courses on CSS, accessibility, performance and more." }
+    ]
+  },
+  {
+    "id": "dsa",
+    "domain": "Data Structures & Algorithms",
+    "emoji": "🧠",
+    "description": "Core problem-solving patterns, complexity and interview prep.",
+    "links": [
+      { "title": "VisuAlgo", "url": "https://visualgo.net/", "type": "tool", "description": "Animated visualisations of data structures and algorithms." },
+      { "title": "LeetCode", "url": "https://leetcode.com/", "type": "practice", "description": "Practice coding problems by topic and difficulty." },
+      { "title": "Big-O Cheat Sheet", "url": "https://www.bigocheatsheet.com/", "type": "article", "description": "Time and space complexity of common operations." },
+      { "title": "CP-Algorithms", "url": "https://cp-algorithms.com/", "type": "docs", "description": "Detailed explanations of classic and competitive algorithms." }
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "domain": "AI & Machine Learning",
+    "emoji": "🤖",
+    "description": "From ML basics to neural networks and practical projects.",
+    "links": [
+      { "title": "Google ML Crash Course", "url": "https://developers.google.com/machine-learning/crash-course", "type": "course", "description": "Fast-paced, practical intro to machine learning." },
+      { "title": "Kaggle Learn", "url": "https://www.kaggle.com/learn", "type": "course", "description": "Short hands-on courses with notebooks you can run." },
+      { "title": "Practical Deep Learning (fast.ai)", "url": "https://course.fast.ai/", "type": "course", "description": "Top-down deep learning course for coders." },
+      { "title": "3Blue1Brown — Neural Networks", "url": "https://www.3blue1brown.com/topics/neural-networks", "type": "video", "description": "Beautifully animated intuition for how neural nets learn." },
+      { "title": "scikit-learn User Guide", "url": "https://scikit-learn.org/stable/user_guide.html", "type": "docs", "description": "Reference for classic ML algorithms in Python." }
+    ]
+  },
+  {
+    "id": "git-devops",
+    "domain": "Git & DevOps",
+    "emoji": "🌿",
+    "description": "Version control, collaboration, containers and shipping code.",
+    "links": [
+      { "title": "Pro Git Book", "url": "https://git-scm.com/book/en/v2", "type": "book", "description": "The free, complete book on Git." },
+      { "title": "Learn Git Branching", "url": "https://learngitbranching.js.org/", "type": "practice", "description": "Interactive visual puzzles to master branching." },
+      { "title": "GitHub Skills", "url": "https://skills.github.com/", "type": "course", "description": "Hands-on courses that run inside GitHub repos." },
+      { "title": "Docker — Get Started", "url": "https://docs.docker.com/get-started/", "type": "docs", "description": "Learn containers step by step." },
+      { "title": "DevOps Roadmap", "url": "https://roadmap.sh/devops", "type": "article", "description": "A visual roadmap of DevOps skills to learn." }
+    ]
+  },
+  {
+    "id": "python",
+    "domain": "Python",
+    "emoji": "🐍",
+    "description": "A friendly language for scripting, data and backend work.",
+    "links": [
+      { "title": "The Python Tutorial", "url": "https://docs.python.org/3/tutorial/", "type": "docs", "description": "Official tutorial covering the language essentials." },
+      { "title": "Real Python", "url": "https://realpython.com/", "type": "article", "description": "In-depth tutorials on practical Python topics." },
+      { "title": "Automate the Boring Stuff", "url": "https://automatetheboringstuff.com/", "type": "book", "description": "Free book on automating everyday tasks with Python." },
+      { "title": "Exercism — Python Track", "url": "https://exercism.org/tracks/python", "type": "practice", "description": "Practice exercises with optional mentoring." }
+    ]
+  },
+  {
+    "id": "ui-ux",
+    "domain": "UI / UX Design",
+    "emoji": "🎨",
+    "description": "Design principles to make interfaces clear and delightful.",
+    "links": [
+      { "title": "Laws of UX", "url": "https://lawsofux.com/", "type": "article", "description": "Key psychology principles behind good design." },
+      { "title": "Material Design 3", "url": "https://m3.material.io/", "type": "docs", "description": "Google's open-source design system and guidelines." },
+      { "title": "Nielsen Norman Group Articles", "url": "https://www.nngroup.com/articles/", "type": "article", "description": "Research-backed UX articles." },
+      { "title": "Coolors", "url": "https://coolors.co/", "type": "tool", "description": "Generate and explore colour palettes quickly." }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "name": "Utkarsh Kumar",
+  "role": "DevSecOps Engineer",
+  "avatar": "",
+  "location": "Bhubneswar, India",
+  "email": "utarshkumar@example.com",
+  "status": "Open to learning & collaborating",
+  "bio": "Curious builder who loves turning ideas into clean, useful applications.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+    { "label": "Portfolio", "url": "https://example.com/" }
+  ],
+  "skills": ["Python", "Git", "SQL", "Problem Solving"],
+  "education": [
+    { "title": "B.Tech, Computer Science", "place": "Placeholder Institute of Technology", "period": "2022 – 2026" },
+    { "title": "Backend Development Bootcamp", "place": "Online", "period": "2024" }
+  ],
+  "progress": {
+    "totalQuizzes": 12,
+    "streakDays": 7,
+    "quizHistory": [
+      { "quiz": "JavaScript Basics", "emoji": "⚡", "score": 4, "total": 6, "date": "2026-12-14" },
+      { "quiz": "HTML & CSS Foundations", "emoji": "🎨", "score": 6, "total": 6, "date": "2026-12-11" },
+      { "quiz": "Git Essentials", "emoji": "🌿", "score": 4, "total": 6, "date": "2026-12-08" },
+      { "quiz": "DSA Fundamentals", "emoji": "🧠", "score": 3, "total": 6, "date": "2026-12-05" },
+      { "quiz": "Python Warm-up", "emoji": "🐍", "score": 7, "total": 10, "date": "2026-12-01" }
+    ],
+    "resourceProgress": [
+      { "domain": "Web Development", "emoji": "🌐", "resource": "MDN — JavaScript Guide", "completed": 75 },
+      { "domain": "Web Development", "emoji": "🌐", "resource": "React Docs — Learn React", "completed": 40 },
+      { "domain": "Data Structures & Algorithms", "emoji": "🧠", "resource": "VisuAlgo", "completed": 55 },
+      { "domain": "Git & DevOps", "emoji": "🌿", "resource": "Learn Git Branching", "completed": 100 },
+      { "domain": "AI & Machine Learning", "emoji": "🤖", "resource": "Google ML Crash Course", "completed": 20 }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "javascript-basics",
+    "title": "JavaScript Basics",
+    "emoji": "⚡",
+    "topic": "JavaScript",
+    "difficulty": "Beginner",
+    "timeMinutes": 5,
+    "description": "Variables, types, operators and array methods — the building blocks of JS.",
+    "questions": [
+      {
+        "id": "js-1",
+        "question": "Which keyword declares a block-scoped variable that cannot be reassigned?",
+        "options": ["var", "let", "const", "static"],
+        "correctIndex": 2,
+        "explanation": "const is block-scoped and cannot be reassigned. let is block-scoped but can be reassigned, and var is function-scoped."
+      },
+      {
+        "id": "js-2",
+        "question": "What does typeof null return?",
+        "options": ["\"null\"", "\"object\"", "\"undefined\"", "\"number\""],
+        "correctIndex": 1,
+        "explanation": "typeof null returns \"object\". It is a long-standing quirk from the first version of JavaScript that was kept for compatibility."
+      },
+      {
+        "id": "js-3",
+        "question": "What is the result of \"5\" + 3?",
+        "options": ["8", "NaN", "TypeError", "\"53\""],
+        "correctIndex": 3,
+        "explanation": "When one operand of + is a string, JavaScript converts the other to a string and concatenates them, giving \"53\"."
+      },
+      {
+        "id": "js-4",
+        "question": "Which array method returns a new array with the result of calling a function on every element?",
+        "options": ["map()", "forEach()", "filter()", "reduce()"],
+        "correctIndex": 0,
+        "explanation": "map() transforms each element and returns a new array. forEach() returns undefined, filter() keeps matching elements, and reduce() produces a single value."
+      },
+      {
+        "id": "js-5",
+        "question": "What does the === operator compare?",
+        "options": ["Only the value, after type conversion", "Value and type, without type conversion", "Only the type", "Only object references"],
+        "correctIndex": 1,
+        "explanation": "=== is strict equality: both value and type must match and no type coercion happens. == converts types before comparing."
+      },
+      {
+        "id": "js-6",
+        "question": "Which of these values is truthy?",
+        "options": ["0", "\"\"", "\"false\"", "null"],
+        "correctIndex": 2,
+        "explanation": "\"false\" is a non-empty string, and every non-empty string is truthy. 0, the empty string and null are all falsy."
+      }
+    ]
+  },
+  {
+    "id": "html-css",
+    "title": "HTML & CSS Foundations",
+    "emoji": "🎨",
+    "topic": "Web",
+    "difficulty": "Beginner",
+    "timeMinutes": 5,
+    "description": "Semantic markup, the box model, Flexbox and selector specificity.",
+    "questions": [
+      {
+        "id": "hc-1",
+        "question": "Which HTML element is used for the most important (top-level) heading?",
+        "options": ["<head>", "<h6>", "<header>", "<h1>"],
+        "correctIndex": 3,
+        "explanation": "<h1> is the top-level heading. <head> holds page metadata, and <header> is a sectioning element for introductory content."
+      },
+      {
+        "id": "hc-2",
+        "question": "Which CSS property sets the space between an element's content and its border?",
+        "options": ["margin", "padding", "gap", "outline"],
+        "correctIndex": 1,
+        "explanation": "padding is the space inside the border, around the content. margin is the space outside the border."
+      },
+      {
+        "id": "hc-3",
+        "question": "In Flexbox, which property aligns items along the main axis?",
+        "options": ["justify-content", "align-items", "align-content", "flex-wrap"],
+        "correctIndex": 0,
+        "explanation": "justify-content aligns items along the main axis (row by default). align-items aligns them along the cross axis."
+      },
+      {
+        "id": "hc-4",
+        "question": "Which selector has the highest specificity?",
+        "options": [".card", "div p", "#main", "div"],
+        "correctIndex": 2,
+        "explanation": "ID selectors (#main) outrank class selectors (.card), which outrank element selectors (div, p)."
+      },
+      {
+        "id": "hc-5",
+        "question": "What does box-sizing: border-box do?",
+        "options": ["Adds a border around the element", "Removes the element's margin", "Makes the element a flex container", "Includes padding and border in the element's width and height"],
+        "correctIndex": 3,
+        "explanation": "With border-box, the width and height you set include padding and border, which makes layouts easier to reason about."
+      },
+      {
+        "id": "hc-6",
+        "question": "Which attribute gives an image alternative text for screen readers?",
+        "options": ["title", "alt", "src", "aria-hidden"],
+        "correctIndex": 1,
+        "explanation": "alt describes the image for screen readers and is shown if the image fails to load."
+      }
+    ]
+  },
+  {
+    "id": "git-essentials",
+    "title": "Git Essentials",
+    "emoji": "🌿",
+    "topic": "Tools",
+    "difficulty": "Beginner",
+    "timeMinutes": 5,
+    "description": "Repositories, staging, branching and syncing with remotes.",
+    "questions": [
+      {
+        "id": "git-1",
+        "question": "Which command creates a new, empty Git repository in the current folder?",
+        "options": ["git start", "git create", "git init", "git new"],
+        "correctIndex": 2,
+        "explanation": "git init creates a new .git directory, turning the current folder into a repository."
+      },
+      {
+        "id": "git-2",
+        "question": "What does git clone do?",
+        "options": ["Copies a remote repository to your machine", "Duplicates the current branch", "Creates a backup of uncommitted changes", "Uploads your repository to GitHub"],
+        "correctIndex": 0,
+        "explanation": "git clone downloads a full copy of a remote repository, including its history, and sets it up as the origin remote."
+      },
+      {
+        "id": "git-3",
+        "question": "Which command stages all changes in the current directory?",
+        "options": ["git commit .", "git push .", "git save .", "git add ."],
+        "correctIndex": 3,
+        "explanation": "git add . stages new and modified files in the current directory so they are included in the next commit."
+      },
+      {
+        "id": "git-4",
+        "question": "What does git pull do?",
+        "options": ["Only downloads changes without merging", "Fetches changes from the remote and integrates them into your branch", "Uploads your local commits", "Deletes the remote branch"],
+        "correctIndex": 1,
+        "explanation": "git pull is git fetch followed by a merge (or rebase, if configured) into your current branch. git fetch alone only downloads."
+      },
+      {
+        "id": "git-5",
+        "question": "Which command creates a new branch called feature and switches to it?",
+        "options": ["git branch -d feature", "git merge feature", "git switch -c feature", "git checkout main"],
+        "correctIndex": 2,
+        "explanation": "git switch -c feature creates and switches to the branch. The older equivalent is git checkout -b feature."
+      },
+      {
+        "id": "git-6",
+        "question": "When does a merge conflict happen?",
+        "options": ["When two branches changed the same lines differently", "When you commit without a message", "When the remote is offline", "When a branch has no commits"],
+        "correctIndex": 0,
+        "explanation": "Git cannot automatically decide which version to keep when the same lines were edited differently, so it asks you to resolve the conflict."
+      }
+    ]
+  },
+  {
+    "id": "dsa-fundamentals",
+    "title": "DSA Fundamentals",
+    "emoji": "🧠",
+    "topic": "DSA",
+    "difficulty": "Intermediate",
+    "timeMinutes": 6,
+    "description": "Complexity, stacks, queues, hashing, trees and sorting.",
+    "questions": [
+      {
+        "id": "dsa-1",
+        "question": "What is the time complexity of binary search on a sorted array?",
+        "options": ["O(n)", "O(log n)", "O(n log n)", "O(1)"],
+        "correctIndex": 1,
+        "explanation": "Binary search halves the search space each step, so it takes about log₂(n) steps: O(log n)."
+      },
+      {
+        "id": "dsa-2",
+        "question": "Which data structure follows Last In, First Out (LIFO)?",
+        "options": ["Queue", "Heap", "Stack", "Linked list"],
+        "correctIndex": 2,
+        "explanation": "A stack returns the most recently added item first, like a stack of plates. A queue is First In, First Out."
+      },
+      {
+        "id": "dsa-3",
+        "question": "What is the average time complexity of looking up a key in a hash table?",
+        "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"],
+        "correctIndex": 0,
+        "explanation": "A good hash function spreads keys evenly, so lookups take constant time on average. The worst case is O(n) when many keys collide."
+      },
+      {
+        "id": "dsa-4",
+        "question": "Which traversal of a binary search tree visits the nodes in sorted order?",
+        "options": ["Preorder", "Postorder", "Level-order", "Inorder"],
+        "correctIndex": 3,
+        "explanation": "Inorder visits left subtree, node, then right subtree. In a BST that yields the keys in ascending order."
+      },
+      {
+        "id": "dsa-5",
+        "question": "Which sorting algorithm is O(n log n) even in the worst case?",
+        "options": ["Quick sort", "Merge sort", "Bubble sort", "Insertion sort"],
+        "correctIndex": 1,
+        "explanation": "Merge sort always splits in half and merges in linear time, so it is O(n log n) in every case. Quick sort degrades to O(n²) with bad pivots."
+      },
+      {
+        "id": "dsa-6",
+        "question": "Which data structure is typically used to implement Breadth-First Search (BFS)?",
+        "options": ["Stack", "Queue", "Binary tree", "Hash set only"],
+        "correctIndex": 1,
+        "explanation": "BFS explores nodes level by level, so it uses a queue to process nodes in the order they were discovered. DFS uses a stack."
+      }
+    ]
+  }
+]
